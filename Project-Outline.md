@@ -24,10 +24,15 @@ Our programming tasks, ordered by priority:
 
 # Classes
 Driver class - This class creates the frame and implements all the classes.
+
 Display class - This class displays the correct layout according to the level.
+
 Chicken class - This class creates chicken objects with lives according to the levels. The chickens will drop eggs and react to the player's hits.
+
 Egg class - This class creates egg objects that drop down and kill the user.
+
 User class - This class creates the user with the chosen avatar. The user will be able to shoot rockets with keyboard input and will move around the screen to avoid chicken objects.
+
 Scoreboard class: This class is for the scoreboard object that will keep track of the player's points.
 
 # Division of Labor
